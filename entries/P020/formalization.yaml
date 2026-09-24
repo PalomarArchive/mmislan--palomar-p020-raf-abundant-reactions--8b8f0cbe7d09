@@ -1,0 +1,112 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Abundant reactions in RAF families with a food-ready RAF or at most two non-food-ready reactions, and equivalence with the union-closed sets conjecture",
+    "description": "In a catalytic reaction system with finitely many reactions, a RAF is a nonempty set of reactions whose reactants are produced from the food set by iterated closure under the selected reactions and whose reactions are each catalysed by a molecule of that closure. Steel asked whether some reaction always lies in at least half of the RAFs. Call a reaction food-ready if all its reactants are food, and abundant if it lies in at least half of the sets in the family formed by the RAFs and the empty set. If some RAF U consists entirely of food-ready reactions, then some reaction of U is abundant, with no condition on the other reactions. If every reaction of the system, except at most two, is food-ready and the system has a RAF, then some reaction is abundant. Finally, the statement that every such system with a RAF has an abundant reaction is equivalent to Frankl's union-closed sets conjecture in the form: every finite union-closed family containing the empty set and a nonempty set has an element lying in at least half of its members.",
+    "authors": [
+      "Michael Mislan"
+    ],
+    "responsible_maintainers": [
+      "Michael Mislan"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "q-bio.MN"
+    ],
+    "msc2020": [
+      "05D05",
+      "92C42",
+      "68V20"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Elementary cores, abundant reactions, and the union-closed boundary of autocatalytic reaction systems",
+      "authors": [
+        "Michael Mislan"
+      ],
+      "type": "paper",
+      "relationship": "formalizes",
+      "location": "papers/P020/paper.pdf",
+      "note": "Companion manuscript. The selected declarations correspond to Theorem 4.1 (global witness clause; also stated as Theorem 1.1), Corollary 5.7 and Theorem 8.4, equivalence (a) <-> (b)."
+    },
+    {
+      "title": "Interior operators and their relationship to autocatalytic networks",
+      "authors": [
+        "Mike Steel"
+      ],
+      "type": "article",
+      "relationship": "background",
+      "id": "doi:10.1007/s10441-023-09472-8",
+      "location": "https://doi.org/10.1007/s10441-023-09472-8 (concluding section)",
+      "note": "Acta Biotheoretica 71(4), article 21 (2023); arXiv:2305.16714. The concluding section asks whether some reaction always lies in at least half of the RAFs, for an elementary or a general catalytic reaction system. The selected declarations prove the empty-inclusive bound for systems containing a food-ready RAF (covering the elementary case) and for systems with at most two non-food-ready reactions, and prove the general case equivalent to Frankl's union-closed sets conjecture."
+    },
+    {
+      "title": "Extremal set systems",
+      "authors": [
+        "Peter Frankl"
+      ],
+      "type": "book chapter",
+      "relationship": "background",
+      "location": "Handbook of Combinatorics, vol. 2, Elsevier, Amsterdam (1995), pp. 1293-1329",
+      "note": "Reference cited by the manuscript for the union-closed sets conjecture, which is the right-hand side of the selected equivalence. No DOI is recorded in the manuscript bibliography."
+    }
+  ],
+  "status": {
+    "scope": "Partial answer to Steel's RAF half-frequency question, in the empty-inclusive form. For types M, R with DecidableEq M, Fintype R, DecidableEq R, Q : CRS M R and C : Catalysis M R, where fixedFamily Q C = {empty} union {S | IsRAF Q C S}: (1) elementary_core_exists_abundant: if IsRAF Q C U and SeedReaction Q r (inputs r subset food) for every r in U, then some r in U has |fixedFamily| <= 2 * #{W in fixedFamily | r in W}. (2) two_nonfood_rafFixedFrankl: for reactions a, b (not necessarily distinct), if SeedReaction Q r for every reaction r of the system other than a and b, then RAFFixedFrankl Q C, i.e. if some RAF exists then some reaction r in R has |rafFamily| + 1 <= 2 * frequency r (equivalently, r is abundant in fixedFamily). (3) all_rafFixedFrankl_iff_all_unionClosedFrankl: at a fixed universe u, (for all M R : Type u with the instances above and all Q, C: RAFFixedFrankl Q C) iff (for all finite U : Type u with DecidableEq and all UnionClosedData D on U, i.e. finite families containing the empty set and closed under binary union: if D has a nonempty member then some i has |D| <= 2 * #{A in D | i in A}). Both implications are proved; neither side is asserted.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "tool_setup": "AI-assisted source migration, metadata preparation and statement packaging using Codex.",
+        "framework": "Codex",
+        "models": []
+      }
+    ],
+    "notes": "AI-assisted development and submission preparation. Complete historical model identifiers are not available in the preserved records and are not inferred. Current source/statement review is agent-assisted; no independent human mathematical review is asserted."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "Source-reading correspondence review in entries/P020/CLAIM-EVIDENCE.md. Historical Lean v4.30.0 receipts exist for all three selected declarations; target-toolchain Solution compilation, Comparator and independent kernel checks are pending. This is not an independent human review."
+  },
+  "fidelity": {
+    "divergences": "Abundance is stated for the fixed family (all RAFs plus the empty set), which is one count stronger than Steel's question over nonempty RAFs. The elementary-core theorem requires the core U itself to be a RAF (viable) with every core reaction food-ready (SeedReaction: inputs contained in food), and locates the abundant reaction in U; it places no condition on reactions outside U. The two-exception theorem hypothesises that every reaction of the whole system other than a and b is food-ready (a condition on the system, not on a particular RAF); a and b need not be distinct, existence of a RAF is the premise of RAFFixedFrankl, and the abundant reaction may lie anywhere in R. The equivalence is stated at a single universe u with molecule and reaction types in that universe; the union-closed side uses finite ground types and families that contain the empty set, with a nonempty member as premise; the standard formulation for union-closed families other than {empty} follows by adjoining the empty set, which is not part of the selected statement. Reaction types are finite; molecule types need not be finite (the manuscript assumes a finite molecule set). The manuscript's Theorem 8.4(c) and the fibrewise, weighted, cycle, projection and structural results are not part of the selected statements."
+  },
+  "alignment": {
+    "namespace": "RAF.Frankl",
+    "statements": [
+      {
+        "source": "Theorem 4.1 (global witness), Theorem 1.1",
+        "lean": "RAF.Frankl.elementary_core_exists_abundant",
+        "module": "Registry.P020.Challenge",
+        "status": "proved",
+        "note": "Hypotheses IsRAF Q C U and SeedReaction Q r for all r in U; conclusion: some r in U with |fixedFamily| <= 2 * #{W in fixedFamily : r in W}. Historical receipt only; target verification pending."
+      },
+      {
+        "source": "Corollary 5.7",
+        "lean": "RAF.Frankl.two_nonfood_rafFixedFrankl",
+        "module": "Registry.P020.Challenge",
+        "status": "proved",
+        "note": "Hypothesis: every reaction other than a and b is food-ready. Conclusion RAFFixedFrankl Q C. Historical receipt only; target verification pending."
+      },
+      {
+        "source": "Theorem 8.4, (a)<->(b)",
+        "lean": "RAF.Frankl.PairGadget.all_rafFixedFrankl_iff_all_unionClosedFrankl",
+        "module": "Registry.P020.Challenge",
+        "status": "adapted",
+        "note": "Equivalence only, per universe level; Frankl's conjecture is not asserted. Item (c) of Theorem 8.4 is not formalized in this statement. Historical receipt only; target verification pending."
+      }
+    ]
+  }
+}
