@@ -4,16 +4,16 @@
     24
   ],
   "historical_verification": "PASS",
-  "challenge": "COMPILES_TARGET_STATEMENT_ONLY",
+  "challenge": "LOCALLY_VERIFIED_TARGET",
   "solution": "LOCALLY_VERIFIED_TARGET",
   "target_compilation": "PASS",
   "comparator": "PASS",
   "independent_kernels": "PASS",
-  "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED_VERIFICATION_PENDING",
+  "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED",
   "metadata_review": "AGENT_PREPARED",
   "scope_gap": false,
   "publication": "NOT_AUTHORIZED",
-  "submission": "NOT_AUTHORIZED",
+  "submission": "ON_HOLD_BY_USER",
   "selected_declarations": [
     "RAF.Frankl.elementary_core_exists_abundant",
     "RAF.Frankl.two_nonfood_rafFixedFrankl",
@@ -26,5 +26,7 @@
   ],
   "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)",
   "verification_receipt": "preparation/verification/P020-release-candidate-run/result.json",
-  "verified_commit": "d3a581b4dc772e33c72079368b35e7db5ddc76e7"
+  "verified_commit": "d3a581b4dc772e33c72079368b35e7db5ddc76e7",
+  "cloud_check": "NOT_RUN",
+  "editorial_review": "NOT_RUN"
 }
