@@ -56,6 +56,7 @@ def SeedReaction (Q : CRS M R) (r : R) : Prop := Enabled Q Q.food r
 end RAF
 
 namespace RAF.Frankl
+section
 open RAF
 variable {M R : Type*} [DecidableEq M]
 
@@ -91,6 +92,7 @@ theorem two_nonfood_rafFixedFrankl (Q : CRS M R) (C : Catalysis M R) (a b : R)
     (hE : ∀ r, r ≠ a → r ≠ b → SeedReaction Q r) : RAFFixedFrankl Q C := by
   sorry
 
+end
 structure UnionClosedData (U : Type*) [DecidableEq U] where
   family : Finset (Finset U)
   empty_mem : ∅ ∈ family
