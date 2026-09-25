@@ -51,7 +51,7 @@ theorem elementaryHornBody_nonempty (Q : CRS M R) (C : Catalysis M R)
     rcases hgraph r hr with hfood' | ⟨u, hu, x, hx, hcat⟩
     · exact (hfood hfood').elim
     · refine ⟨u, ?_⟩
-      rw [elementaryHornBody, if_neg hfood,
+      rw [elementaryHornBody, ite_eq_right hfood,
         mem_productPredecessors]
       exact ⟨x, hx, hcat⟩
 
@@ -106,7 +106,7 @@ theorem elementary_false_iff_empty_or_isRAF
             simp [elementaryHornBody, hy]
           exact hrT (hbody hrr)
         have huBody : u ∈ elementaryHornBody Q C r := by
-          rw [elementaryHornBody, if_neg hnofood,
+          rw [elementaryHornBody, ite_eq_right hnofood,
             mem_productPredecessors]
           exact ⟨x, hx, hcat⟩
         have huT : u ∈ T := hbody huBody
@@ -147,7 +147,6 @@ theorem elementary_normalized_rafFixedFrankl
     obtain ⟨S, hS⟩ := hne
     obtain ⟨r, _⟩ := ((mem_rafFamily Q C S).mp hS).1
     exact ⟨r⟩
-  letI : Nonempty R := hR
   obtain ⟨r, hr⟩ :=
     dependencyHornComplementFamily_exists_abundant
       (elementaryHornBody Q C) d hdep

@@ -76,7 +76,7 @@ theorem dependencyHornCellMap_mapsTo
     have hins : dependencyHornDNF body (insert r T) :=
       ⟨q, by simpa [hqr] using hqT,
         hbody.trans (Finset.subset_insert r T)⟩
-    rw [dependencyHornCellMap, if_pos hfree]
+    rw [dependencyHornCellMap, ite_eq_left hfree]
     exact (mem_dependencyHornOneCells body (insert r T) r).2
       ⟨hins, Finset.mem_insert_self r T⟩
   · have hhead : body r ⊆ T := by
@@ -86,7 +86,7 @@ theorem dependencyHornCellMap_mapsTo
         exact hfree ⟨q, hqT, hbody, hne⟩
       simpa [hqr] using hbody
     have hdT : d r ∈ T := hhead (hdep r)
-    rw [dependencyHornCellMap, if_neg hfree]
+    rw [dependencyHornCellMap, ite_eq_right hfree]
     exact (mem_dependencyHornOneCells body T (d r)).2 ⟨hz.1, hdT⟩
 
 theorem dependencyHornCellMap_injOn
@@ -101,7 +101,7 @@ theorem dependencyHornCellMap_injOn
   rw [mem_dependencyHornZeroCells] at hA hB
   by_cases ha : dependencyHornHasFreeCover body A a
   · by_cases hb : dependencyHornHasFreeCover body B b
-    · simp only [dependencyHornCellMap, ha, hb, if_true] at hEq
+    · simp only [dependencyHornCellMap, ha, hb, ite_true] at hEq
       have hab : a = b := congrArg Prod.snd hEq
       subst b
       have hsets : insert a A = insert a B := congrArg Prod.fst hEq
@@ -109,7 +109,7 @@ theorem dependencyHornCellMap_injOn
       have hAB : A = B := by simpa [hA.2, hB.2] using herase
       subst B
       rfl
-    · simp only [dependencyHornCellMap, ha, hb, if_true, if_false] at hEq
+    · simp only [dependencyHornCellMap, ha, hb, ite_true, ite_false] at hEq
       have hadb : a = d b := congrArg Prod.snd hEq
       have hBA : B = insert a A := (congrArg Prod.fst hEq).symm
       obtain ⟨q, hqA, hqbody, hqa⟩ := ha
@@ -126,7 +126,7 @@ theorem dependencyHornCellMap_injOn
         · exact (Finset.subset_insert a A).trans (by
             rw [← hBA])
   · by_cases hb : dependencyHornHasFreeCover body B b
-    · simp only [dependencyHornCellMap, ha, hb, if_false, if_true] at hEq
+    · simp only [dependencyHornCellMap, ha, hb, ite_false, ite_true] at hEq
       have hbda : b = d a := congrArg Prod.snd hEq.symm
       have hAB : A = insert b B := congrArg Prod.fst hEq
       obtain ⟨q, hqB, hqbody, hqb⟩ := hb
@@ -142,7 +142,7 @@ theorem dependencyHornCellMap_injOn
           simp [hqb, hqB]
         · exact (Finset.subset_insert b B).trans (by
             rw [← hAB])
-    · simp only [dependencyHornCellMap, ha, hb, if_false] at hEq
+    · simp only [dependencyHornCellMap, ha, hb, ite_false] at hEq
       have hAB : A = B := congrArg Prod.fst hEq
       subst B
       have hahead : ∀ q, q ∉ A → body q ⊆ A → q = a := by

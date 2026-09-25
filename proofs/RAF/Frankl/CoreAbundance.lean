@@ -72,7 +72,6 @@ theorem elementary_core_exists_abundant
   have hn : Nonempty {r // r ∈ U} := by
     obtain ⟨r,hr⟩ := hU.1
     exact ⟨⟨r,hr⟩⟩
-  letI := hn
   apply Exists.elim (exists_frequency_of_fibre_average
     (fixedFamily Q C) (toRestricted U) (fun W => W \ U) ?_)
   · intro r hr

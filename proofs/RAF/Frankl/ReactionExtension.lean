@@ -66,7 +66,7 @@ theorem extensionBody_hit_iff (Q : CRS M R) (C : Catalysis M R)
       exact extensionSupport_mono Q C Finset.subset_union_right ho
     · intro _
       exact ⟨r,hr,by simp [extensionBody,ho]⟩
-  · simp only [extensionBody,if_neg ho,Finset.mem_filter,Finset.mem_univ,true_and]
+  · simp only [extensionBody,ite_eq_right ho,Finset.mem_filter,Finset.mem_univ,true_and]
     constructor
     · rintro ⟨p,hp,hc⟩
       exact Or.inr ⟨p.1, Finset.mem_union_left T

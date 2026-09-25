@@ -83,10 +83,10 @@ theorem conditionedCellMap_mapsTo
   change (T,r) ∈ matrixCells (conditionedHorn body P) false at hz
   simp only [mem_matrixCells, Bool.false_eq_true, ↓reduceIte] at hz
   by_cases hf : conditionedFree body P T r
-  · rw [conditionedCellMap, if_pos hf]
+  · rw [conditionedCellMap, ite_eq_left hf]
     exact (mem_matrixCells _ true _ _).2
       ⟨conditioned_free_insert body P hmono hf, Finset.mem_insert_self r T⟩
-  · rw [conditionedCellMap, if_neg hf]
+  · rw [conditionedCellMap, ite_eq_right hf]
     exact (mem_matrixCells _ true _ _).2
       ⟨hz.1, (conditioned_noFree_head body P hz.1 hf).2 (hdep r)⟩
 
@@ -103,7 +103,7 @@ theorem conditionedCellMap_injOn
   simp only [mem_matrixCells, Bool.false_eq_true, ↓reduceIte] at hA hB
   by_cases ha : conditionedFree body P A a
   · by_cases hb : conditionedFree body P B b
-    · simp only [conditionedCellMap, ha, hb, if_true] at heq
+    · simp only [conditionedCellMap, ha, hb, ite_true] at heq
       have hab : a = b := congrArg Prod.snd heq
       subst b
       have hsets : insert a A = insert a B := congrArg Prod.fst heq
@@ -111,18 +111,18 @@ theorem conditionedCellMap_injOn
       have hAB : A = B := by simpa [hA.2, hB.2] using herase
       subst B
       rfl
-    · simp only [conditionedCellMap, ha, hb, if_true, if_false] at heq
+    · simp only [conditionedCellMap, ha, hb, ite_true, ite_false] at heq
       have hab : a = d b := congrArg Prod.snd heq
       have hBA : B = insert a A := (congrArg Prod.fst heq).symm
       exact (hb (hBA ▸ conditioned_free_dependency_insert body P d hdep hmono
         hA.2 hab ha)).elim
   · by_cases hb : conditionedFree body P B b
-    · simp only [conditionedCellMap, ha, hb, if_true, if_false] at heq
+    · simp only [conditionedCellMap, ha, hb, ite_true, ite_false] at heq
       have hba : b = d a := congrArg Prod.snd heq.symm
       have hAB : A = insert b B := congrArg Prod.fst heq
       exact (ha (hAB ▸ conditioned_free_dependency_insert body P d hdep hmono
         hB.2 hba hb)).elim
-    · simp only [conditionedCellMap, ha, hb, if_false] at heq
+    · simp only [conditionedCellMap, ha, hb, ite_false] at heq
       have hAB : A = B := congrArg Prod.fst heq
       subst B
       have hh := conditioned_noFree_head body P hA.1 ha
