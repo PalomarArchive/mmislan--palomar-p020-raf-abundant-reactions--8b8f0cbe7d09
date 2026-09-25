@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Registry.P020.Challenge",
+  "solution_module": "Registry.P020.Solution",
+  "theorem_names": [
+    "RAF.Frankl.elementary_core_exists_abundant",
+    "RAF.Frankl.two_nonfood_rafFixedFrankl",
+    "RAF.Frankl.PairGadget.all_rafFixedFrankl_iff_all_unionClosedFrankl"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/root/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/root/.elan/toolchains/leanprover--lean4---v4.35.0-rc2/bin/con-ron"
+    ]
+  }
+}

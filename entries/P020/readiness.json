@@ -5,10 +5,10 @@
   ],
   "historical_verification": "PASS",
   "challenge": "COMPILES_TARGET_STATEMENT_ONLY",
-  "solution": "DRAFT_NOT_VERIFIED",
-  "target_compilation": "NOT_RUN",
-  "comparator": "NOT_RUN",
-  "independent_kernels": "NOT_RUN",
+  "solution": "LOCALLY_VERIFIED_TARGET",
+  "target_compilation": "PASS",
+  "comparator": "PASS",
+  "independent_kernels": "PASS",
   "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED_VERIFICATION_PENDING",
   "metadata_review": "AGENT_PREPARED",
   "scope_gap": false,
@@ -20,9 +20,11 @@
     "RAF.Frankl.PairGadget.all_rafFixedFrankl_iff_all_unionClosedFrankl"
   ],
   "claim_evidence": "entries/P020/CLAIM-EVIDENCE.md",
-  "target_repairs": "BUILDS_LOCALLY_RECEIPT_PENDING",
+  "target_repairs": "VERIFIED_LOCALLY",
   "target_repair_records": [
     "preparation/repairs/2026-09-25/RUN-FIXES.json"
   ],
-  "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)"
+  "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)",
+  "verification_receipt": "preparation/verification/P020-release-candidate-run/result.json",
+  "verified_commit": "d3a581b4dc772e33c72079368b35e7db5ddc76e7"
 }
