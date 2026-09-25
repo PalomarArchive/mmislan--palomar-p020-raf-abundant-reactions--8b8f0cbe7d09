@@ -1,4 +1,4 @@
-# RAF abundance: special cases and equivalence with Frankl's conjecture
+# The RAF abundance conjecture: equivalence with Frankl's union-closed sets conjecture and special cases
 
 Michael Mislan
 
