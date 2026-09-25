@@ -41,7 +41,6 @@ theorem core_restrict_injOn (Q : CRS M R) (C : Catalysis M R) (U T : Finset R) :
   have ha := (Finset.mem_filter.mp hA).2
   have hb := (Finset.mem_filter.mp hB).2
   have h := congrArg (fun S => fromRestricted S ∪ T) heq
-  dsimp only at h
   rw [← ha,core_exterior_reconstruct] at h
   rw [ha,← hb,core_exterior_reconstruct] at h
   exact h

@@ -221,9 +221,7 @@ theorem matrixCells_complement_card (H : Finset R → Prop) (bit : Bool) :
       have hT : T = Finset.univ \ S := (congrArg Prod.fst heq).symm
       have hr : r = s := (congrArg Prod.snd heq).symm
       subst T; subst r
-      cases bit <;> simpa only [mem_matrixCells, Finset.mem_sdiff,
-        Finset.mem_univ, true_and, Bool.not_true, Bool.not_false,
-        ↓reduceIte, not_not] using hs
+      cases bit <;> simpa using hs
     · intro ht
       refine ⟨(Finset.univ \ T,r), ?_, ?_⟩
       · cases bit <;> simpa using ht

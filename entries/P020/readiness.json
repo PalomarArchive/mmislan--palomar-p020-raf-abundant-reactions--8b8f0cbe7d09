@@ -20,10 +20,11 @@
     "RAF.Frankl.PairGadget.all_rafFixedFrankl_iff_all_unionClosedFrankl"
   ],
   "claim_evidence": "entries/P020/CLAIM-EVIDENCE.md",
-  "target_repairs": "PREPARED_NOT_COMPILED",
+  "target_repairs": "BUILDS_LOCALLY_RECEIPT_PENDING",
   "target_repair_records": [
     "preparation/repairs/2026-09-25/MECHANICAL.json",
-    "preparation/repairs/2026-09-25/G1.json"
+    "preparation/repairs/2026-09-25/G1.json",
+    "preparation/repairs/2026-09-25/RUN-FIXES.json"
   ],
   "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)"
 }
