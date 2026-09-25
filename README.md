@@ -1,4 +1,4 @@
-# Abundant reactions in RAF families with a food-ready RAF or at most two non-food-ready reactions, and equivalence with the union-closed sets conjecture
+# RAF abundance: special cases and equivalence with Frankl's conjecture
 
 Michael Mislan
 
