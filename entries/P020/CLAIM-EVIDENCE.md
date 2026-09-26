@@ -5,7 +5,7 @@ Source-reading review dated 2026-09-24. No Lean was executed for this review.
 This is an agent-assisted reading of `Registry/P020/Challenge.lean`, the proof
 sources imported by `Registry/P020/Solution.lean`, and the companion manuscript
 (`papers/P020/paper.pdf`). It is not an independent human review.
-The official local verification completed at 2026-09-25T20:07:19.040415+00:00 on Lean 4.35.0-rc2: Solution compilation, exact Comparator comparison and con-ron, NanoDa and Lean kernel checks passed. This presentation candidate preserves all proof, Challenge, Comparator and pinned dependency files of the verified candidate. The exact-commit Palomar cloud check and editorial review have not run.
+The official local verification completed at 2026-09-25T20:07:19.040415+00:00 on Lean 4.35.0-rc2: Solution compilation, exact Comparator comparison and con-ron, NanoDa and Lean kernel checks passed. This presentation candidate preserves all proof, Challenge, Comparator and pinned dependency files of the verified candidate. This records local verification completed before submission. Subsequent exact-commit Palomar cloud verification and editorial review are recorded by Palomar separately.
 
 Notation. `fixedFamily Q C` is the finite family of all RAFs of `Q` (sets
 `S` with `IsRAF Q C S`: nonempty, food-generated through the iterated closure

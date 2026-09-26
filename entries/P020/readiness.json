@@ -10,10 +10,10 @@
   "comparator": "PASS",
   "independent_kernels": "PASS",
   "statement_fidelity": "SOURCE_READ_AGENT_REVIEWED",
-  "metadata_review": "AGENT_PREPARED",
+  "metadata_review": "REREVIEWED_2026_09_26",
   "scope_gap": false,
-  "publication": "NOT_AUTHORIZED",
-  "submission": "ON_HOLD_BY_USER",
+  "publication": "AUTHORIZED_2026_09_26",
+  "submission": "AUTHORIZED_2026_09_26",
   "selected_declarations": [
     "RAF.Frankl.elementary_core_exists_abundant",
     "RAF.Frankl.two_nonfood_rafFixedFrankl",
@@ -27,6 +27,7 @@
   "previous_target_run": "FAILED (preparation/verification/remaining-submit-ready)",
   "verification_receipt": "preparation/verification/P020-release-candidate-run/result.json",
   "verified_commit": "d3a581b4dc772e33c72079368b35e7db5ddc76e7",
-  "cloud_check": "NOT_RUN",
-  "editorial_review": "NOT_RUN"
+  "cloud_check": "NOT_RUN_AT_PREPARATION",
+  "editorial_review": "NOT_RUN_AT_PREPARATION",
+  "preparation_snapshot_utc": "2026-09-26T14:35:25.034184+00:00"
 }

@@ -41,7 +41,7 @@
       "type": "paper",
       "relationship": "background",
       "id": "arxiv:2305.16714v4",
-      "location": "https://doi.org/10.1007/s10441-023-09472-8 (concluding section)",
+      "location": "https://arxiv.org/abs/2305.16714v4",
       "note": "Acta Biotheoretica 71(4), article 21 (2023); arXiv:2305.16714. The concluding section asks whether some reaction always lies in at least half of the RAFs, for an elementary or a general catalytic reaction system. The selected declarations prove the empty-inclusive bound for systems containing a food-ready RAF (covering the elementary case) and for systems with at most two non-food-ready reactions, and prove the general case equivalent to Frankl's union-closed sets conjecture. Preprint: https://arxiv.org/abs/2305.16714v4."
     },
     {
@@ -78,7 +78,7 @@
   },
   "review": {
     "status": "agent-reviewed",
-    "notes": "The official local verification completed at 2026-09-25T20:07:19.040415+00:00 on Lean 4.35.0-rc2: Solution compilation, exact Comparator comparison and con-ron, NanoDa and Lean kernel checks passed. This presentation candidate preserves all proof, Challenge, Comparator and pinned dependency files of the verified candidate. The exact-commit Palomar cloud check and editorial review have not run. Claim correspondence: entries/P020/CLAIM-EVIDENCE.md. Agent-assisted review, not an independent human review."
+    "notes": "The official local verification completed at 2026-09-25T20:07:19.040415+00:00 on Lean 4.35.0-rc2: Solution compilation, exact Comparator comparison and con-ron, NanoDa and Lean kernel checks passed. This presentation candidate preserves all proof, Challenge, Comparator and pinned dependency files of the verified candidate. This records local verification completed before submission. Subsequent exact-commit Palomar cloud verification and editorial review are recorded by Palomar separately. Claim correspondence: entries/P020/CLAIM-EVIDENCE.md. Agent-assisted review, not an independent human review."
   },
   "fidelity": {
     "divergences": "Abundance is stated for the fixed family (all RAFs plus the empty set), which is one count stronger than Steel's question over nonempty RAFs. The elementary-core theorem requires the core U itself to be a RAF (viable) with every core reaction food-ready (SeedReaction: inputs contained in food), and locates the abundant reaction in U; it places no condition on reactions outside U. The two-exception theorem hypothesises that every reaction of the whole system other than a and b is food-ready (a condition on the system, not on a particular RAF); a and b need not be distinct, existence of a RAF is the premise of RAFFixedFrankl, and the abundant reaction may lie anywhere in R. The equivalence is stated at a single universe u with molecule and reaction types in that universe; the union-closed side uses finite ground types and families that contain the empty set, with a nonempty member as premise; the standard formulation for union-closed families other than {empty} follows by adjoining the empty set, which is not part of the selected statement. Reaction types are finite; molecule types need not be finite (the manuscript assumes a finite molecule set). The manuscript's Theorem 8.4(c) and the fibrewise, weighted, cycle, projection and structural results are not part of the selected statements."
