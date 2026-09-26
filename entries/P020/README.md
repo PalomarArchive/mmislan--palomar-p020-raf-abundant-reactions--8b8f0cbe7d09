@@ -4,6 +4,6 @@ In a catalytic reaction system with finitely many reactions, a RAF is a nonempty
 
 [Challenge](../../Registry/P020/Challenge.lean) · [Solution](../../Registry/P020/Solution.lean) · [Comparator](comparator.json) · [Manuscript](../../papers/P020/paper.pdf) · [Claim correspondence](CLAIM-EVIDENCE.md)
 
-## Evidence
+## Verification
 
-The official local verification completed at 2026-09-25T20:07:19.040415+00:00 on Lean 4.35.0-rc2: Solution compilation, exact Comparator comparison and con-ron, NanoDa and Lean kernel checks passed. This presentation candidate preserves all proof, Challenge, Comparator and pinned dependency files of the verified candidate. This records local verification completed before submission. Subsequent exact-commit Palomar cloud verification and editorial review are recorded by Palomar separately.
+The three selected theorems passed exact statement comparison and verification by con-ron, NanoDa and the Lean kernel on Lean 4.35.0-rc2. The verification report is in `preparation/verification/P020-release-candidate-run/result.json`.

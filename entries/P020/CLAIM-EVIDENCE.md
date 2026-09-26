@@ -1,11 +1,6 @@
-# P020: claim-to-evidence correspondence
+# P020: theorem and literature correspondence
 
-Source-reading review dated 2026-09-24. No Lean was executed for this review.
-
-This is an agent-assisted reading of `Registry/P020/Challenge.lean`, the proof
-sources imported by `Registry/P020/Solution.lean`, and the companion manuscript
-(`papers/P020/paper.pdf`). It is not an independent human review.
-The official local verification completed at 2026-09-25T20:07:19.040415+00:00 on Lean 4.35.0-rc2: Solution compilation, exact Comparator comparison and con-ron, NanoDa and Lean kernel checks passed. This presentation candidate preserves all proof, Challenge, Comparator and pinned dependency files of the verified candidate. This records local verification completed before submission. Subsequent exact-commit Palomar cloud verification and editorial review are recorded by Palomar separately.
+The three selected theorems passed exact statement comparison and verification by con-ron, NanoDa and the Lean kernel on Lean 4.35.0-rc2. The verification report is in `preparation/verification/P020-release-candidate-run/result.json`.
 
 Notation. `fixedFamily Q C` is the finite family of all RAFs of `Q` (sets
 `S` with `IsRAF Q C S`: nonempty, food-generated through the iterated closure
@@ -38,11 +33,6 @@ Manuscript. Theorem 1.1 / Theorem 4.1 (`thm:core`), the witness clause of
 proved in the manuscript and in `proofs/RAF/Frankl/ReactionExtension.lean`
 (`extensionFibre_average`) but are not themselves selected.
 
-Evidence. Historical receipt
-`migration/historical-receipts/418bc3a16b57313b3c76.json` (Lean v4.30.0,
-root `StructuralMain.lean`) and `383b9cd34d10d6c8fae9.json` (root
-`TwoGate.lean`); axioms `propext`, `Classical.choice`, `Quot.sound`. The
-recorded elaborated type matches the Challenge statement by reading. Subsequent full target verification is recorded above.
 
 ### `RAF.Frankl.two_nonfood_rafFixedFrankl`
 
@@ -58,9 +48,6 @@ RAFs together with the empty set. The existence of a RAF is the premise inside
 Manuscript. Corollary 5.7 (`cor:two`), via Theorem 4.1 and Lemma 5.6
 (`lem:transversal`, formal RAF form `two_hit_rafFixedFrankl`).
 
-Evidence. Historical receipt `383b9cd34d10d6c8fae9.json` (root
-`TwoGate.lean`), same three axioms; elaborated type matches by reading.
-Subsequent full target verification is recorded above.
 
 ### `RAF.Frankl.PairGadget.all_rafFixedFrankl_iff_all_unionClosedFrankl`
 
@@ -79,13 +66,8 @@ sets conjecture. Neither side is asserted; this is an equivalence only.
 
 Manuscript. Theorem 8.4 (`thm:equiv`), the equivalence (a)⇔(b). Item (c)
 (the sparse coreless class) is a paper corollary using Theorem 8.2 and
-Proposition 8.3; it is not part of the selected statement. The direction
-(b)⇒(a) uses the producer–gate construction `PairGadget.crs`; (a)⇒(b) uses
-that `fixedFamily` is union-closed.
+Proposition 8.3; it is not part of the selected statement. The implication from universal RAF abundance to Frankl's conjecture uses the producer–gate construction `PairGadget.crs`; the converse uses that `fixedFamily` is union-closed.
 
-Evidence. Historical receipt `0cf25d3ba62aa11a7893.json` (root
-`PairStructural.lean`; the theorem is defined in `PairGadget.lean`), same
-three axioms; elaborated type matches by reading. Subsequent full target verification is recorded above.
 
 ## Literature correspondence
 
@@ -121,6 +103,5 @@ What the entry settles:
   the sparse two-round universality theorem, and Theorem 8.4(c). The manuscript's
   appendix records which of these were compiled historically; several examples
   and algorithms are checked only by hand or by script.
-- Historical receipts describe the original Lean 4.30 checks; the full target-toolchain pass is recorded above.
 
 Primary preprint: https://arxiv.org/abs/2305.16714v4
